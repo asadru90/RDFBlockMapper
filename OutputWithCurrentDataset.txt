@@ -1,0 +1,32 @@
+C:\Users\M.Naveed\Desktop\ThesisPresentation\.venv\Scripts\python.exe C:\Users\M.Naveed\Desktop\ThesisPresentation\RDFBlockMapper-Dec2026.py 
+Loading graph data...
+Encoding terms and building indexes...
+Mapping to strands...
+Indexing strands:   41.07 %
+Dictionary strands: 58.93 %
+Total strands:      159646
+Running query...
+Rows decoded by the query: 30501
+
+######################### Mapping and query statistics #########################
+File name...................: knowledge-organizations_202307.txt
+Total RDF terms.............: 22575
+Total RDF triples...........: 123477
+Block size..................: 768
+Total blocks................: 754
+Total strands...............: 159646
+Strands above avg...........: 2.65 %
+Total memory mapping........: 7.31 MB
+First block size............: 3443
+Min block size..............: 14
+Max block size..............: 13924
+Avg block size..............: 211
+First query min I/O.........: 2.17 %
+First query max I/O.........: 10.88 %
+First query avg I/O.........: 2.29 %
+Subsequent query min I/O....: 0.01 %
+Subsequent query max I/O....: 8.72 %
+Subsequent query avg I/O....: 0.13 %
+################################################################################
+
+Process finished with exit code 0
