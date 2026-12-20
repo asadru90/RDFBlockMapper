@@ -1,0 +1,941 @@
+########################### Mapping Queries Statistics ##############################
+
+After prefixes handling..: Latest Upate: Dec2026
+New Code: File name .....: MusicArtist.txt
+Total RDF terms..........: 2696
+Total RDF triples........: 3321.0
+Blocks Size..............: 72
+Total Blocks.............: 72
+Total Strands............: 8505
+Total Memory Mapping.....: 0.39 MB
+First Blocks Size........: 1009
+Min Blocks Size..........: 27
+Max Blocks Size..........: 2194
+Avg Blocks Size..........: 118
+First Query Min I/O......: 12.18 %
+First Query Max I/O......: 37.66 %
+First Query Avg I/O......: 13.25 %
+Subsequent Min Query I/O.: 0.32 %
+Subsequent Max Query I/O.: 25.80 %
+Subsequent Avg Query I/O.: 1.39 %
+
+#####################################################################################
+########################### Mapping Queries Statistics ##############################
+
+After prefixes handling..: Latest Upate: Dec2026
+New Code: File name .....: MusicArtist.txt
+Total RDF terms..........: 2696
+Total RDF triples........: 3321.0
+Blocks Size..............: 128
+Total Blocks.............: 124
+Total Strands............: 10959
+Total Memory Mapping.....: 0.50 MB
+First Blocks Size........: 372
+Min Blocks Size..........: 12
+Max Blocks Size..........: 2491
+Avg Blocks Size..........: 88
+First Query Min I/O......: 3.50 %
+First Query Max I/O......: 26.12 %
+First Query Avg I/O......: 4.20 %
+Subsequent Min Query I/O.: 0.11 %
+Subsequent Max Query I/O.: 22.73 %
+Subsequent Avg Query I/O.: 0.80 %
+
+#####################################################################################
+########################### Mapping Queries Statistics ##############################
+
+After prefixes handling..: Latest Upate: Dec2026
+New Code: File name .....: MusicArtist.txt
+Total RDF terms..........: 2696
+Total RDF triples........: 3321.0
+Blocks Size..............: 192
+Total Blocks.............: 181
+Total Strands............: 10541
+Total Memory Mapping.....: 0.48 MB
+First Blocks Size........: 584
+Min Blocks Size..........: 12
+Max Blocks Size..........: 2280
+Avg Blocks Size..........: 58
+First Query Min I/O......: 5.65 %
+First Query Max I/O......: 27.17 %
+First Query Avg I/O......: 6.09 %
+Subsequent Min Query I/O.: 0.11 %
+Subsequent Max Query I/O.: 21.63 %
+Subsequent Avg Query I/O.: 0.55 %
+
+#####################################################################################
+########################### Mapping Queries Statistics ##############################
+
+After prefixes handling..: Latest Upate: Dec2026
+New Code: File name .....: MusicArtist.txt
+Total RDF terms..........: 2696
+Total RDF triples........: 3321.0
+Blocks Size..............: 256
+Total Blocks.............: 246
+Total Strands............: 8522
+Total Memory Mapping.....: 0.39 MB
+First Blocks Size........: 1233
+Min Blocks Size..........: 7
+Max Blocks Size..........: 1941
+Avg Blocks Size..........: 34
+First Query Min I/O......: 14.55 %
+First Query Max I/O......: 37.24 %
+First Query Avg I/O......: 14.87 %
+Subsequent Min Query I/O.: 0.08 %
+Subsequent Max Query I/O.: 22.78 %
+Subsequent Avg Query I/O.: 0.40 %
+
+#####################################################################################
+########################### Mapping Queries Statistics ##############################
+
+After prefixes handling..: Latest Upate: Dec2026
+New Code: File name .....: MusicArtist.txt
+Total RDF terms..........: 2696
+Total RDF triples........: 3321.0
+Blocks Size..............: 512
+Total Blocks.............: 451
+Total Strands............: 9729
+Total Memory Mapping.....: 0.45 MB
+First Blocks Size........: 1202
+Min Blocks Size..........: 3
+Max Blocks Size..........: 1764
+Avg Blocks Size..........: 21
+First Query Min I/O......: 12.39 %
+First Query Max I/O......: 30.49 %
+First Query Avg I/O......: 12.57 %
+Subsequent Min Query I/O.: 0.03 %
+Subsequent Max Query I/O.: 18.13 %
+Subsequent Avg Query I/O.: 0.22 %
+
+#####################################################################################
+########################### Mapping Queries Statistics ##############################
+
+After prefixes handling..: Latest Upate: Dec2026
+New Code: File name .....: MusicArtist.txt
+Total RDF terms..........: 2696
+Total RDF triples........: 3321.0
+Blocks Size..............: 768
+Total Blocks.............: 675
+Total Strands............: 6967
+Total Memory Mapping.....: 0.32 MB
+First Blocks Size........: 2918
+Min Blocks Size..........: 3
+Max Blocks Size..........: 575
+Avg Blocks Size..........: 10
+First Query Min I/O......: 41.93 %
+First Query Max I/O......: 50.14 %
+First Query Avg I/O......: 42.03 %
+Subsequent Min Query I/O.: 0.04 %
+Subsequent Max Query I/O.: 8.25 %
+Subsequent Avg Query I/O.: 0.14 %
+
+#####################################################################################
+########################### Mapping Queries Statistics ##############################
+
+After prefixes handling..: Latest Upate: Dec2026
+New Code: File name .....: MusicArtist.txt
+Total RDF terms..........: 2696
+Total RDF triples........: 3321.0
+Blocks Size..............: 1024
+Total Blocks.............: 900
+Total Strands............: 7751
+Total Memory Mapping.....: 0.35 MB
+First Blocks Size........: 2872
+Min Blocks Size..........: 3
+Max Blocks Size..........: 621
+Avg Blocks Size..........: 8
+First Query Min I/O......: 37.09 %
+First Query Max I/O......: 45.07 %
+First Query Avg I/O......: 37.16 %
+Subsequent Min Query I/O.: 0.04 %
+Subsequent Max Query I/O.: 8.01 %
+Subsequent Avg Query I/O.: 0.10 %
+
+#####################################################################################
+
+
+
+
+
+########################### Mapping Queries Statistics ##############################
+
+After prefixes handling..: Latest Upate: Dec2026
+New Code: File name .....: authors.txt
+Total RDF terms..........: 4258
+Total RDF triples........: 5320.0
+Blocks Size..............: 72
+Total Blocks.............: 72
+Total Strands............: 11560
+Total Memory Mapping.....: 0.53 MB
+First Blocks Size........: 167
+Min Blocks Size..........: 78
+Max Blocks Size..........: 4417
+Avg Blocks Size..........: 160
+First Query Min I/O......: 2.12 %
+First Query Max I/O......: 39.65 %
+First Query Avg I/O......: 2.83 %
+Subsequent Min Query I/O.: 0.67 %
+Subsequent Max Query I/O.: 38.21 %
+Subsequent Avg Query I/O.: 1.38 %
+
+#####################################################################################
+
+########################### Mapping Queries Statistics ##############################
+
+After prefixes handling..: Latest Upate: Dec2026
+New Code: File name .....: authors.txt
+Total RDF terms..........: 4258
+Total RDF triples........: 5320.0
+Blocks Size..............: 128
+Total Blocks.............: 127
+Total Strands............: 11580
+Total Memory Mapping.....: 0.53 MB
+First Blocks Size........: 305
+Min Blocks Size..........: 9
+Max Blocks Size..........: 4311
+Avg Blocks Size..........: 91
+First Query Min I/O......: 2.71 %
+First Query Max I/O......: 39.86 %
+First Query Avg I/O......: 3.42 %
+Subsequent Min Query I/O.: 0.08 %
+Subsequent Max Query I/O.: 37.23 %
+Subsequent Avg Query I/O.: 0.79 %
+
+#####################################################################################
+
+########################### Mapping Queries Statistics ##############################
+
+After prefixes handling..: Latest Upate: Dec2026
+New Code: File name .....: authors.txt
+Total RDF terms..........: 4258
+Total RDF triples........: 5320.0
+Blocks Size..............: 192
+Total Blocks.............: 187
+Total Strands............: 11635
+Total Memory Mapping.....: 0.53 MB
+First Blocks Size........: 413
+Min Blocks Size..........: 4
+Max Blocks Size..........: 4229
+Avg Blocks Size..........: 62
+First Query Min I/O......: 3.58 %
+First Query Max I/O......: 39.90 %
+First Query Avg I/O......: 4.08 %
+Subsequent Min Query I/O.: 0.03 %
+Subsequent Max Query I/O.: 36.35 %
+Subsequent Avg Query I/O.: 0.53 %
+
+#####################################################################################
+
+########################### Mapping Queries Statistics ##############################
+
+After prefixes handling..: Latest Upate: Dec2026
+New Code: File name .....: authors.txt
+Total RDF terms..........: 4258
+Total RDF triples........: 5320.0
+Blocks Size..............: 256
+Total Blocks.............: 252
+Total Strands............: 12473
+Total Memory Mapping.....: 0.57 MB
+First Blocks Size........: 581
+Min Blocks Size..........: 9
+Max Blocks Size..........: 3888
+Avg Blocks Size..........: 49
+First Query Min I/O......: 4.73 %
+First Query Max I/O......: 35.83 %
+First Query Avg I/O......: 5.05 %
+Subsequent Min Query I/O.: 0.07 %
+Subsequent Max Query I/O.: 31.17 %
+Subsequent Avg Query I/O.: 0.39 %
+
+#####################################################################################
+
+########################### Mapping Queries Statistics ##############################
+
+After prefixes handling..: Latest Upate: Dec2026
+New Code: File name .....: authors.txt
+Total RDF terms..........: 4258
+Total RDF triples........: 5320.0
+Blocks Size..............: 512
+Total Blocks.............: 474
+Total Strands............: 11335
+Total Memory Mapping.....: 0.52 MB
+First Blocks Size........: 1506
+Min Blocks Size..........: 6
+Max Blocks Size..........: 3071
+Avg Blocks Size..........: 23
+First Query Min I/O......: 13.34 %
+First Query Max I/O......: 40.38 %
+First Query Avg I/O......: 13.49 %
+Subsequent Min Query I/O.: 0.05 %
+Subsequent Max Query I/O.: 27.09 %
+Subsequent Avg Query I/O.: 0.20 %
+
+#####################################################################################
+
+########################### Mapping Queries Statistics ##############################
+
+After prefixes handling..: Latest Upate: Dec2026
+New Code: File name .....: authors.txt
+Total RDF terms..........: 4258
+Total RDF triples........: 5320.0
+Blocks Size..............: 768
+Total Blocks.............: 711
+Total Strands............: 11290
+Total Memory Mapping.....: 0.52 MB
+First Blocks Size........: 2098
+Min Blocks Size..........: 4
+Max Blocks Size..........: 2141
+Avg Blocks Size..........: 15
+First Query Min I/O......: 18.62 %
+First Query Max I/O......: 37.55 %
+First Query Avg I/O......: 18.72 %
+Subsequent Min Query I/O.: 0.04 %
+Subsequent Max Query I/O.: 18.96 %
+Subsequent Avg Query I/O.: 0.13 %
+
+#####################################################################################
+
+########################### Mapping Queries Statistics ##############################
+
+After prefixes handling..: Latest Upate: Dec2026
+New Code: File name .....: authors.txt
+Total RDF terms..........: 4258
+Total RDF triples........: 5320.0
+Blocks Size..............: 1024
+Total Blocks.............: 853
+Total Strands............: 10938
+Total Memory Mapping.....: 0.50 MB
+First Blocks Size........: 2561
+Min Blocks Size..........: 3
+Max Blocks Size..........: 2162
+Avg Blocks Size..........: 12
+First Query Min I/O......: 23.44 %
+First Query Max I/O......: 43.18 %
+First Query Avg I/O......: 23.52 %
+Subsequent Min Query I/O.: 0.03 %
+Subsequent Max Query I/O.: 19.77 %
+Subsequent Avg Query I/O.: 0.11 %
+
+#####################################################################################
+
+########################### Mapping Queries Statistics ##############################
+
+After prefixes handling..: Latest Upate: Dec2026
+New Code: File name .....: films.txt
+Total RDF terms..........: 5278
+Total RDF triples........: 6529.0
+Blocks Size..............: 72
+Total Blocks.............: 73
+Total Strands............: 7844
+Total Memory Mapping.....: 0.36 MB
+First Blocks Size........: 95
+Min Blocks Size..........: 24
+Max Blocks Size..........: 2803
+Avg Blocks Size..........: 107
+First Query Min I/O......: 1.52 %
+First Query Max I/O......: 36.95 %
+First Query Avg I/O......: 2.58 %
+Subsequent Min Query I/O.: 0.31 %
+Subsequent Max Query I/O.: 35.73 %
+Subsequent Avg Query I/O.: 1.36 %
+
+#####################################################################################
+
+########################### Mapping Queries Statistics ##############################
+
+After prefixes handling..: Latest Upate: Dec2026
+New Code: File name .....: films.txt
+Total RDF terms..........: 5278
+Total RDF triples........: 6529.0
+Blocks Size..............: 128
+Total Blocks.............: 127
+Total Strands............: 7841
+Total Memory Mapping.....: 0.36 MB
+First Blocks Size........: 173
+Min Blocks Size..........: 27
+Max Blocks Size..........: 2725
+Avg Blocks Size..........: 61
+First Query Min I/O......: 2.55 %
+First Query Max I/O......: 36.96 %
+First Query Avg I/O......: 2.98 %
+Subsequent Min Query I/O.: 0.34 %
+Subsequent Max Query I/O.: 34.75 %
+Subsequent Avg Query I/O.: 0.78 %
+
+#####################################################################################
+
+########################### Mapping Queries Statistics ##############################
+
+After prefixes handling..: Latest Upate: Dec2026
+New Code: File name .....: films.txt
+Total RDF terms..........: 5278
+Total RDF triples........: 6529.0
+Blocks Size..............: 192
+Total Blocks.............: 190
+Total Strands............: 7905
+Total Memory Mapping.....: 0.36 MB
+First Blocks Size........: 229
+Min Blocks Size..........: 14
+Max Blocks Size..........: 2692
+Avg Blocks Size..........: 41
+First Query Min I/O......: 3.07 %
+First Query Max I/O......: 36.95 %
+First Query Avg I/O......: 3.42 %
+Subsequent Min Query I/O.: 0.18 %
+Subsequent Max Query I/O.: 34.05 %
+Subsequent Avg Query I/O.: 0.52 %
+
+#####################################################################################
+
+########################### Mapping Queries Statistics ##############################
+
+After prefixes handling..: Latest Upate: Dec2026
+New Code: File name .....: films.txt
+Total RDF terms..........: 5278
+Total RDF triples........: 6529.0
+Blocks Size..............: 256
+Total Blocks.............: 253
+Total Strands............: 7927
+Total Memory Mapping.....: 0.36 MB
+First Blocks Size........: 305
+Min Blocks Size..........: 5
+Max Blocks Size..........: 2660
+Avg Blocks Size..........: 31
+First Query Min I/O......: 3.91 %
+First Query Max I/O......: 37.40 %
+First Query Avg I/O......: 4.24 %
+Subsequent Min Query I/O.: 0.06 %
+Subsequent Max Query I/O.: 33.56 %
+Subsequent Avg Query I/O.: 0.39 %
+
+#####################################################################################
+
+########################### Mapping Queries Statistics ##############################
+
+After prefixes handling..: Latest Upate: Dec2026
+New Code: File name .....: films.txt
+Total RDF terms..........: 5278
+Total RDF triples........: 6529.0
+Blocks Size..............: 512
+Total Blocks.............: 481
+Total Strands............: 7685
+Total Memory Mapping.....: 0.35 MB
+First Blocks Size........: 1148
+Min Blocks Size..........: 5
+Max Blocks Size..........: 1017
+Avg Blocks Size..........: 15
+First Query Min I/O......: 15.00 %
+First Query Max I/O......: 28.17 %
+First Query Avg I/O......: 15.13 %
+Subsequent Min Query I/O.: 0.07 %
+Subsequent Max Query I/O.: 13.23 %
+Subsequent Avg Query I/O.: 0.20 %
+
+#####################################################################################
+
+########################### Mapping Queries Statistics ##############################
+
+After prefixes handling..: Latest Upate: Dec2026
+New Code: File name .....: films.txt
+Total RDF terms..........: 5278
+Total RDF triples........: 6529.0
+Blocks Size..............: 768
+Total Blocks.............: 755
+Total Strands............: 7200
+Total Memory Mapping.....: 0.33 MB
+First Blocks Size........: 1907
+Min Blocks Size..........: 3
+Max Blocks Size..........: 1353
+Avg Blocks Size..........: 9
+First Query Min I/O......: 26.53 %
+First Query Max I/O......: 45.28 %
+First Query Avg I/O......: 26.61 %
+Subsequent Min Query I/O.: 0.04 %
+Subsequent Max Query I/O.: 18.79 %
+Subsequent Avg Query I/O.: 0.12 %
+
+#####################################################################################
+
+########################### Mapping Queries Statistics ##############################
+
+After prefixes handling..: Latest Upate: Dec2026
+New Code: File name .....: films.txt
+Total RDF terms..........: 5278
+Total RDF triples........: 6529.0
+Blocks Size..............: 1024
+Total Blocks.............: 881
+Total Strands............: 8164
+Total Memory Mapping.....: 0.37 MB
+First Blocks Size........: 1499
+Min Blocks Size..........: 3
+Max Blocks Size..........: 947
+Avg Blocks Size..........: 9
+First Query Min I/O......: 18.40 %
+First Query Max I/O......: 29.96 %
+First Query Avg I/O......: 18.47 %
+Subsequent Min Query I/O.: 0.04 %
+Subsequent Max Query I/O.: 11.60 %
+Subsequent Avg Query I/O.: 0.11 %
+
+#####################################################################################
+
+########################### Mapping Queries Statistics ##############################
+
+After prefixes handling..: Latest Upate: Dec2026
+New Code: File name .....: books.txt
+Total RDF terms..........: 4624
+Total RDF triples........: 9503.0
+Blocks Size..............: 72
+Total Blocks.............: 73
+Total Strands............: 15211
+Total Memory Mapping.....: 0.70 MB
+First Blocks Size........: 188
+Min Blocks Size..........: 11
+Max Blocks Size..........: 3213
+Avg Blocks Size..........: 208
+First Query Min I/O......: 1.31 %
+First Query Max I/O......: 22.36 %
+First Query Avg I/O......: 2.60 %
+Subsequent Min Query I/O.: 0.07 %
+Subsequent Max Query I/O.: 21.12 %
+Subsequent Avg Query I/O.: 1.37 %
+
+#####################################################################################
+
+########################### Mapping Queries Statistics ##############################
+
+After prefixes handling..: Latest Upate: Dec2026
+New Code: File name .....: books.txt
+Total RDF terms..........: 4624
+Total RDF triples........: 9503.0
+Blocks Size..............: 128
+Total Blocks.............: 126
+Total Strands............: 13002
+Total Memory Mapping.....: 0.60 MB
+First Blocks Size........: 847
+Min Blocks Size..........: 16
+Max Blocks Size..........: 1841
+Avg Blocks Size..........: 103
+First Query Min I/O......: 6.64 %
+First Query Max I/O......: 20.67 %
+First Query Avg I/O......: 7.31 %
+Subsequent Min Query I/O.: 0.12 %
+Subsequent Max Query I/O.: 14.16 %
+Subsequent Avg Query I/O.: 0.79 %
+
+#####################################################################################
+
+########################### Mapping Queries Statistics ##############################
+
+After prefixes handling..: Latest Upate: Dec2026
+New Code: File name .....: books.txt
+Total RDF terms..........: 4624
+Total RDF triples........: 9503.0
+Blocks Size..............: 192
+Total Blocks.............: 186
+Total Strands............: 14820
+Total Memory Mapping.....: 0.68 MB
+First Blocks Size........: 423
+Min Blocks Size..........: 17
+Max Blocks Size..........: 3065
+Avg Blocks Size..........: 79
+First Query Min I/O......: 2.97 %
+First Query Max I/O......: 23.54 %
+First Query Avg I/O......: 3.39 %
+Subsequent Min Query I/O.: 0.11 %
+Subsequent Max Query I/O.: 20.68 %
+Subsequent Avg Query I/O.: 0.53 %
+
+#####################################################################################
+
+########################### Mapping Queries Statistics ##############################
+
+After prefixes handling..: Latest Upate: Dec2026
+New Code: File name .....: books.txt
+Total RDF terms..........: 4624
+Total RDF triples........: 9503.0
+Blocks Size..............: 256
+Total Blocks.............: 245
+Total Strands............: 12303
+Total Memory Mapping.....: 0.56 MB
+First Blocks Size........: 1050
+Min Blocks Size..........: 8
+Max Blocks Size..........: 2582
+Avg Blocks Size..........: 50
+First Query Min I/O......: 8.60 %
+First Query Max I/O......: 29.52 %
+First Query Avg I/O......: 8.94 %
+Subsequent Min Query I/O.: 0.07 %
+Subsequent Max Query I/O.: 20.99 %
+Subsequent Avg Query I/O.: 0.41 %
+
+#####################################################################################
+
+########################### Mapping Queries Statistics ##############################
+
+After prefixes handling..: Latest Upate: Dec2026
+New Code: File name .....: books.txt
+Total RDF terms..........: 4624
+Total RDF triples........: 9503.0
+Blocks Size..............: 512
+Total Blocks.............: 464
+Total Strands............: 12881
+Total Memory Mapping.....: 0.59 MB
+First Blocks Size........: 1508
+Min Blocks Size..........: 4
+Max Blocks Size..........: 1450
+Avg Blocks Size..........: 27
+First Query Min I/O......: 11.74 %
+First Query Max I/O......: 22.96 %
+First Query Avg I/O......: 11.92 %
+Subsequent Min Query I/O.: 0.03 %
+Subsequent Max Query I/O.: 11.26 %
+Subsequent Avg Query I/O.: 0.21 %
+
+#####################################################################################
+
+########################### Mapping Queries Statistics ##############################
+
+After prefixes handling..: Latest Upate: Dec2026
+New Code: File name .....: books.txt
+Total RDF terms..........: 4624
+Total RDF triples........: 9503.0
+Blocks Size..............: 768
+Total Blocks.............: 662
+Total Strands............: 11911
+Total Memory Mapping.....: 0.55 MB
+First Blocks Size........: 2383
+Min Blocks Size..........: 3
+Max Blocks Size..........: 1309
+Avg Blocks Size..........: 17
+First Query Min I/O......: 20.03 %
+First Query Max I/O......: 31.00 %
+First Query Avg I/O......: 20.15 %
+Subsequent Min Query I/O.: 0.03 %
+Subsequent Max Query I/O.: 10.99 %
+Subsequent Avg Query I/O.: 0.14 %
+
+#####################################################################################
+
+########################### Mapping Queries Statistics ##############################
+
+After prefixes handling..: Latest Upate: Dec2026
+New Code: File name .....: books.txt
+Total RDF terms..........: 4624
+Total RDF triples........: 9503.0
+Blocks Size..............: 1024
+Total Blocks.............: 926
+Total Strands............: 12608
+Total Memory Mapping.....: 0.58 MB
+First Blocks Size........: 2454
+Min Blocks Size..........: 3
+Max Blocks Size..........: 1209
+Avg Blocks Size..........: 13
+First Query Min I/O......: 19.49 %
+First Query Max I/O......: 29.05 %
+First Query Avg I/O......: 19.57 %
+Subsequent Min Query I/O.: 0.02 %
+Subsequent Max Query I/O.: 9.59 %
+Subsequent Avg Query I/O.: 0.10 %
+
+#####################################################################################
+
+########################### Mapping Queries Statistics ##############################
+
+After prefixes handling..: Latest Upate: Dec2026
+New Code: File name .....: knowledge-organizations_202307.txt
+Total RDF terms..........: 22575
+Total RDF triples........: 123477.0
+Blocks Size..............: 256
+Total Blocks.............: 255
+Total Strands............: 167378
+Total Memory Mapping.....: 7.66 MB
+First Blocks Size........: 968
+Min Blocks Size..........: 185
+Max Blocks Size..........: 21548
+Avg Blocks Size..........: 656
+First Query Min I/O......: 0.69 %
+First Query Max I/O......: 13.45 %
+First Query Avg I/O......: 0.97 %
+Subsequent Min Query I/O.: 0.11 %
+Subsequent Max Query I/O.: 12.87 %
+Subsequent Avg Query I/O.: 0.39 %
+
+#####################################################################################
+
+########################### Mapping Queries Statistics ##############################
+
+After prefixes handling..: Latest Upate: Dec2026
+New Code: File name .....: knowledge-organizations_202307.txt
+Total RDF terms..........: 22575
+Total RDF triples........: 123477.0
+Blocks Size..............: 512
+Total Blocks.............: 503
+Total Strands............: 161528
+Total Memory Mapping.....: 7.39 MB
+First Blocks Size........: 2247
+Min Blocks Size..........: 73
+Max Blocks Size..........: 15499
+Avg Blocks Size..........: 321
+First Query Min I/O......: 1.44 %
+First Query Max I/O......: 10.99 %
+First Query Avg I/O......: 1.59 %
+Subsequent Min Query I/O.: 0.05 %
+Subsequent Max Query I/O.: 9.60 %
+Subsequent Avg Query I/O.: 0.20 %
+
+#####################################################################################
+
+########################### Mapping Queries Statistics ##############################
+
+After prefixes handling..: Latest Upate: Dec2026
+New Code: File name .....: knowledge-organizations_202307.txt
+Total RDF terms..........: 22575
+Total RDF triples........: 123477.0
+Blocks Size..............: 768
+Total Blocks.............: 754
+Total Strands............: 159603
+Total Memory Mapping.....: 7.31 MB
+First Blocks Size........: 3442
+Min Blocks Size..........: 14
+Max Blocks Size..........: 13924
+Avg Blocks Size..........: 211
+First Query Min I/O......: 2.17 %
+First Query Max I/O......: 10.88 %
+First Query Avg I/O......: 2.29 %
+Subsequent Min Query I/O.: 0.01 %
+Subsequent Max Query I/O.: 8.72 %
+Subsequent Avg Query I/O.: 0.13 %
+
+#####################################################################################
+
+########################### Mapping Queries Statistics ##############################
+
+After prefixes handling..: Latest Upate: Dec2026
+New Code: File name .....: knowledge-organizations_202307.txt
+Total RDF terms..........: 22575
+Total RDF triples........: 123477.0
+Blocks Size..............: 1024
+Total Blocks.............: 983
+Total Strands............: 157480
+Total Memory Mapping.....: 7.21 MB
+First Blocks Size........: 3751
+Min Blocks Size..........: 13
+Max Blocks Size..........: 14012
+Avg Blocks Size..........: 160
+First Query Min I/O......: 2.39 %
+First Query Max I/O......: 11.28 %
+First Query Avg I/O......: 2.48 %
+Subsequent Min Query I/O.: 0.01 %
+Subsequent Max Query I/O.: 8.90 %
+Subsequent Avg Query I/O.: 0.10 %
+
+#####################################################################################
+
+########################### Mapping Queries Statistics ##############################
+
+After prefixes handling..: Latest Upate: Dec2026
+New Code: File name .....: knowledge-organizations_202307.txt
+Total RDF terms..........: 22575
+Total RDF triples........: 123477.0
+Blocks Size..............: 2048
+Total Blocks.............: 1883
+Total Strands............: 121049
+Total Memory Mapping.....: 5.54 MB
+First Blocks Size........: 11074
+Min Blocks Size..........: 4
+Max Blocks Size..........: 9278
+Avg Blocks Size..........: 64
+First Query Min I/O......: 9.15 %
+First Query Max I/O......: 16.81 %
+First Query Avg I/O......: 9.20 %
+Subsequent Min Query I/O.: 0.00 %
+Subsequent Max Query I/O.: 7.66 %
+Subsequent Avg Query I/O.: 0.05 %
+
+#####################################################################################
+
+########################### Mapping Queries Statistics ##############################
+
+After prefixes handling..: Latest Upate: Dec2026
+New Code: File name .....: BLICBasicBooks_sample.txt
+Total RDF terms..........: 303060
+Total RDF triples........: 1578339
+Blocks Size..............: 576
+Total Blocks.............: 577
+Total Strands............: 1278803
+Total Memory Mapping.....: 58.54 MB
+First Blocks Size........: 1704
+Min Blocks Size..........: 68
+Max Blocks Size..........: 311480
+Avg Blocks Size..........: 2216
+First Query Min I/O......: 0.14 %
+First Query Max I/O......: 24.49 %
+First Query Avg I/O......: 0.31 %
+Subsequent Min Query I/O.: 0.01 %
+Subsequent Max Query I/O.: 24.36 %
+Subsequent Avg Query I/O.: 0.17 %
+
+#####################################################################################
+
+########################### Mapping Queries Statistics ##############################
+
+After prefixes handling..: Latest Upate: Dec2026
+New Code: File name .....: BLICBasicBooks_sample.txt
+Total RDF terms..........: 303113
+Total RDF triples........: 526144.0
+Blocks Size..............: 768
+Total Blocks.............: 769
+Total Strands............: 1277103
+Total Memory Mapping.....: 58.46 MB
+First Blocks Size........: 2803
+Min Blocks Size..........: 297
+Max Blocks Size..........: 310585
+Avg Blocks Size..........: 1660
+First Query Min I/O......: 0.24 %
+First Query Max I/O......: 24.54 %
+First Query Avg I/O......: 0.35 %
+Subsequent Min Query I/O.: 0.02 %
+Subsequent Max Query I/O.: 24.32 %
+Subsequent Avg Query I/O.: 0.13 %
+
+#####################################################################################
+
+########################### Mapping Queries Statistics ##############################
+
+After prefixes handling..: Latest Upate: Dec2026
+New Code: File name .....: BLICBasicBooks_sample.txt
+Total RDF terms..........: 303060
+Total RDF triples........: 1578339
+Blocks Size..............: 1024
+Total Blocks.............: 1025
+Total Strands............: 1270131
+Total Memory Mapping.....: 58.14 MB
+First Blocks Size........: 3771
+Min Blocks Size..........: 317
+Max Blocks Size..........: 310189
+Avg Blocks Size..........: 1239
+First Query Min I/O......: 0.32 %
+First Query Max I/O......: 24.72 %
+First Query Avg I/O......: 0.39 %
+Subsequent Min Query I/O.: 0.02 %
+Subsequent Max Query I/O.: 24.42 %
+Subsequent Avg Query I/O.: 0.10 %
+
+#####################################################################################
+
+########################### Mapping Queries Statistics ##############################
+
+After prefixes handling..: Latest Upate: Dec2026
+New Code: File name .....: BLICBasicBooks_sample.txt
+Total RDF terms..........: 303113
+Total RDF triples........: 526144.0
+Blocks Size..............: 2048
+Total Blocks.............: 2036
+Total Strands............: 1274863
+Total Memory Mapping.....: 58.36 MB
+First Blocks Size........: 8289
+Min Blocks Size..........: 70
+Max Blocks Size..........: 299624
+Avg Blocks Size..........: 626
+First Query Min I/O......: 0.66 %
+First Query Max I/O......: 24.15 %
+First Query Avg I/O......: 0.70 %
+Subsequent Min Query I/O.: 0.01 %
+Subsequent Max Query I/O.: 23.50 %
+Subsequent Avg Query I/O.: 0.05 %
+
+#####################################################################################
+
+########################### Mapping Queries Statistics ##############################
+
+After prefixes handling..: Latest Upate: Dec2026
+New Code: File name .....: BNBLODS_sample.txt
+Total RDF terms..........: 347171
+Total RDF triples........: 3380277
+Blocks Size..............: 598
+Total Blocks.............: 599
+Total Strands............: 2021254
+Total Memory Mapping.....: 92.53 MB
+First Blocks Size........: 2070
+Min Blocks Size..........: 429
+Max Blocks Size..........: 231870
+Avg Blocks Size..........: 3374
+First Query Min I/O......: 0.12 %
+First Query Max I/O......: 11.57 %
+First Query Avg I/O......: 0.27 %
+Subsequent Min Query I/O.: 0.02 %
+Subsequent Max Query I/O.: 11.47 %
+Subsequent Avg Query I/O.: 0.17 %
+
+#####################################################################################
+
+########################### Mapping Queries Statistics ##############################
+
+After prefixes handling..: Latest Upate: Dec2026
+New Code: File name .....: BNBLODS_sample.txt
+Total RDF terms..........: 347223
+Total RDF triples........: 1126790.0
+Blocks Size..............: 768
+Total Blocks.............: 768
+Total Strands............: 2097352
+Total Memory Mapping.....: 96.01 MB
+First Blocks Size........: 3234
+Min Blocks Size..........: 313
+Max Blocks Size..........: 196585
+Avg Blocks Size..........: 2730
+First Query Min I/O......: 0.17 %
+First Query Max I/O......: 9.53 %
+First Query Avg I/O......: 0.28 %
+Subsequent Min Query I/O.: 0.01 %
+Subsequent Max Query I/O.: 9.37 %
+Subsequent Avg Query I/O.: 0.13 %
+
+#####################################################################################
+
+########################### Mapping Queries Statistics ##############################
+
+After prefixes handling..: Latest Upate: Dec2026
+New Code: File name .....: BNBLODS_sample.txt
+Total RDF terms..........: 347223
+Total RDF triples........: 1126790.0
+Blocks Size..............: 2048
+Total Blocks.............: 2044
+Total Strands............: 2138283
+Total Memory Mapping.....: 97.88 MB
+First Blocks Size........: 8422
+Min Blocks Size..........: 124
+Max Blocks Size..........: 192815
+Avg Blocks Size..........: 1046
+First Query Min I/O......: 0.40 %
+First Query Max I/O......: 9.41 %
+First Query Avg I/O......: 0.44 %
+Subsequent Min Query I/O.: 0.01 %
+Subsequent Max Query I/O.: 9.02 %
+Subsequent Avg Query I/O.: 0.05 %
+
+#####################################################################################
+
+########################### Mapping Queries Statistics ##############################
+
+After prefixes handling..: Latest Upate: Dec2026
+New Code: File name .....: BNBLODC_sample.txt
+Total RDF terms..........: 523711
+Total RDF triples........: 1786709.0
+Blocks Size..............: 768
+Total Blocks.............: 769
+Total Strands............: 3011327
+Total Memory Mapping.....: 137.85 MB
+First Blocks Size........: 2745
+Min Blocks Size..........: 505
+Max Blocks Size..........: 247328
+Avg Blocks Size..........: 3915
+First Query Min I/O......: 0.11 %
+First Query Max I/O......: 8.30 %
+First Query Avg I/O......: 0.22 %
+Subsequent Min Query I/O.: 0.02 %
+Subsequent Max Query I/O.: 8.21 %
+Subsequent Avg Query I/O.: 0.13 %
+
+#####################################################################################
+
